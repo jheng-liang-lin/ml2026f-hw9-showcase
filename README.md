@@ -14,4 +14,4 @@
 
 `fonts/` 內的三套自製字型檔（`MOE115598097.ttf`、`Big5_Big5e_115598097.ttf`、`noto115598097.ttf`）皆採用 **SIL Open Font License 1.1（OFL-1.1）** 授權，詳細條文見 [`LICENSE`](./LICENSE)。
 
-字型以 **FontDiffuser** 結合個人手寫字跡，並以思源黑體等標準字型作為字形參考生成。展示網頁改自課程提供的參考模板，`assets/` 內的對照字型為 **思源黑體（Noto Sans CJK TC）**，沿用其原本的 **SIL OFL-1.1** 授權。
+字型以 **FontDiffuser** 結合個人手寫字跡，並以思源黑體等標準字型作為字形參考生成。展示網頁改自課程提供的參考模板，`assets/` 內的對照字型為 Google 與 Adobe 釋出的 **思源黑體（Noto Sans CJK TC）**，沿用其原本的 **SIL OFL-1.1** 授權（見 [`assets/OFL.txt`](./assets/OFL.txt)）。
